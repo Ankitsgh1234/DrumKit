@@ -8,7 +8,7 @@ Users can play different drum sounds using keyboard keys or by clicking on the d
 
 ## 🚀 Live Demo
 
-👉 https://ankitsgh1234.github.io/drumkit/
+👉 https://ankitsgh1234.github.io/DrumKit/
 
 ---
 
