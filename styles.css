@@ -1,0 +1,144 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #ffffff;
+  margin-top: 30px;
+  font-size: 3rem;
+  letter-spacing: 2px;
+}
+
+/* Display Text */
+#display {
+  text-align: center;
+  color: #00f2ff;
+  font-size: 1.8rem;
+  margin: 15px 0 25px 0;
+  transition: 0.3s ease;
+}
+
+/* Container */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  padding: 20px;
+}
+
+/* Drum Buttons (Glass Effect) */
+.drum {
+  width: 150px;
+  height: 150px;
+  margin: 15px;
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  transition: all 0.2s ease;
+}
+
+/* Hover Effect */
+.drum:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+  box-shadow: 0 0 25px #00f2ff;
+}
+
+/* Pressed Animation */
+.pressed {
+  transform: scale(0.9);
+  box-shadow: 0 0 30px #00f2ff;
+  opacity: 0.8;
+}
+
+/* Individual Background Images */
+.W {
+  background-image: url("images/crash.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.A {
+  background-image: url("images/kick.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.S {
+  background-image: url("images/snare.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.D {
+  background-image: url("images/tom1.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.J {
+  background-image: url("images/tom2.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.K {
+  background-image: url("images/tom3.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.L {
+  background-image: url("images/tom4.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: white;
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .drum {
+    width: 110px;
+    height: 110px;
+    font-size: 2.5rem;
+    margin: 10px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  #display {
+    font-size: 1.2rem;
+  }
+}
